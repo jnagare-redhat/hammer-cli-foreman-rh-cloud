@@ -45,7 +45,7 @@ module HammerCLIForemanRhCloud
       desc 'Start new report generation'
 
       option ['--no-upload'], :flag, _('Generate the report, but do not upload')
-      success_message _('Report generation started successfully, task id: %{id}')
+      success_message _('Report generation started successfully, task id: %<id>s')
       failure_message _('Failed to start report generation task, please check server logs for more information.')
 
       build_options
