@@ -42,6 +42,6 @@ describe 'insights inventory generate-report' do
     params = ['--organization-id', '2', '--async']
     result = run_cmd(@cmd + params)
     assert_equal HammerCLI::EX_OK, result.exit_code
-    assert_match(/Report generation started successfully, task id: #{task_id}/, result.out)
+    assert_match(/Task id: #{task_id}/, result.out)
   end
 end
